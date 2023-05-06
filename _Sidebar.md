@@ -1,0 +1,3 @@
+- Register with Gmail
+- Create a Post (RichText) in Diffrence Mood (Categories)
+- Voice Typing
